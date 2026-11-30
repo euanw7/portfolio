@@ -41,6 +41,10 @@ assets/favicon.svg  Browser tab icon
      GitHub Pages. For applications, add your number to the contact list (there's a
      comment showing where) and save that PDF in `cv/private/`, which is git-ignored.
 3. **Projects**: edit `data/projects.js`. The comment at the top explains each field.
+   - `category`: which group the card goes in: `featured` (large card at the top),
+     `client`, `games` or `tools`. Group headings are the `group*` labels in `lang/*.js`.
+   - `origin`: optional name of the project this one grew out of; it's shown as a
+     "Where it started" link on this card instead of as its own card.
    - `accent`: `orange` or `blue`, the card's ink colour.
    - `image`: optional screenshot. Landscape images around 16:10 fit best.
    - `video`: optional looping clip (MP4) shown instead of the image; the image becomes its poster.

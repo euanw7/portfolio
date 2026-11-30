@@ -672,6 +672,22 @@ svg { flex-shrink: 0; }
 }
 
 /* ---------- Projects ---------- */
+.project-groups { display: grid; gap: clamp(2rem, 5vw, 3rem); }
+.project-group-title {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin: 0 0 1rem;
+  font: 600 .85rem var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+.project-group-title::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--rule-soft);
+}
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
@@ -817,6 +833,73 @@ svg { flex-shrink: 0; }
   text-decoration-color: var(--accent);
 }
 .project-link:hover { text-decoration-color: var(--ink); }
+
+/* Featured card: one wide card, image beside the text on larger screens */
+.project-group-featured .project-grid { grid-template-columns: 1fr; }
+.project-featured .project-body { padding: 1.4rem 1.6rem 0; }
+.project-featured .project-title { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.project-featured .project-summary { font-size: 1.05rem; }
+.project-highlights { margin-bottom: 1.1rem; font-size: .95rem; }
+.project-highlights li::before { background: var(--accent); }
+
+@media (min-width: 820px) {
+  .project-featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  /* The image fills the card's height without stretching it */
+  .project-featured .project-img {
+    position: relative;
+    aspect-ratio: auto;
+    min-height: 18rem;
+    border-bottom: 0;
+    border-right: 2px solid var(--ink);
+  }
+  .project-featured .project-img :is(img, video) { position: absolute; inset: 0; }
+}
+
+/* "Where it started": opens the project this one grew out of.
+   Sits above the card-wide click area, like .project-link. */
+.project-origin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem .75rem;
+  margin: 0 0 1.1rem;
+  padding: .65rem .85rem;
+  border: 1px dashed var(--rule);
+  font-size: .92rem;
+}
+.project-origin-label {
+  font: 600 .72rem var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--muted);
+}
+.project-origin-open {
+  position: relative;
+  z-index: 1;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 600 .95rem var(--font-body);
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+.project-origin-open:hover { text-decoration-color: var(--ink); }
+.project-origin-open:focus-visible { outline: 2px dashed var(--blue); outline-offset: 3px; }
+.project-origin-meta {
+  margin-left: .6em;
+  font: 500 .75rem var(--font-mono);
+  color: var(--muted);
+  text-decoration: none;
+  display: inline-block;
+}
+.project-origin-open span[aria-hidden] { color: var(--accent); text-decoration: none; display: inline-block; }
 
 /* ---------- Project details dialog ---------- */
 html:has(.project-dialog[open]) { overflow: hidden; }

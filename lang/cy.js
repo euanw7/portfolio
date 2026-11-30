@@ -93,9 +93,10 @@ window.LANGUAGES.cy = {
     "exp.stroomworks.intro":
       "Gweithio ar Stroom, platfform dadansoddi data ar raddfa fawr a ddatblygwyd yn wreiddiol gan GCHQ.",
     "exp.stroomworks.points": [
-      "Cynnal ac ehangu Stroom gan ddefnyddio Java a fframwaith gwe GWT.",
-      "Cyflwyno prosiect Python annibynnol sy'n cynhyrchu rheolau dadansoddi Stroom drwy gyfuno a normaleiddio data o MITRE ATT&amp;CK a SigmaHQ, gan alluogi canfod ystod eang o weithgarwch maleisus mewn Logiau Digwyddiadau Windows.",
-      "Dylunio ac adeiladu sgriptiau awtomeiddio sy'n troi setiau data gwybodaeth am fygythiadau yn rheolau canfod y gellir eu defnyddio.",
+      "Cynnal ac ehangu Stroom gan ddefnyddio Java a fframwaith gwe GWT, gan gyfrannu nodweddion ac atgyweiriadau i'r prosiect cod agored cyhoeddus, fel math newydd o ddogfen gyda gweithredu wedi'i amserlennu, ffwythiant entropi Shannon a llwytho ffeiliau zip i fyny o'r rhyngwyneb.",
+      "Un o brif ddatblygwyr nodwedd map llawr rhyngweithiol newydd sy'n dangos endidau ar gynlluniau adeiladau ac yn ailchwarae gweithgarwch dros amser. Adeiladu'r cynfas map gyda chwyddo a phanio, y llinell amser gyda histogram a rheolyddion chwarae, llwybrau symud wedi'u hanimeiddio, olrhain ardaloedd a chlystyru endidau, ar ôl creu prototeip cyntaf o'r syniad fel ap bwrdd gwaith JavaFX.",
+      "Cyflwyno prosiect Python annibynnol sy'n cynhyrchu rheolau dadansoddi Stroom drwy gyfuno a normaleiddio data o MITRE ATT&amp;CK a SigmaHQ, gyda sgriptiau awtomeiddio sy'n troi'r data gwybodaeth am fygythiadau yn rheolau canfod y gellir eu defnyddio ar gyfer Logiau Digwyddiadau Windows.",
+      "Cyd-ddatblygu gwefan newydd y cwmni yn Next.js, React, TypeScript a Tailwind CSS i gymryd lle gwefan Wix: adeiladwaith statig gyda'r broses ddefnyddio wedi'i hawtomeiddio, gwelliannau hygyrchedd WCAG, dadansoddeg sy'n dibynnu ar ganiatâd, a dogfennaeth y cynnyrch wedi'i chynnwys.",
       "Cyflwyno gwaith technegol yn uniongyrchol i'r cleient, casglu adborth ac addasu'r gwaith i fodloni gofynion gweithredol.",
       "Gweithio mewn tîm Agile gyda chyfarfodydd stand-up dyddiol ac adolygiadau wythnosol, gan gyflawni i derfynau amser tynn a chadw ansawdd y cod a'r ddogfennaeth yn uchel.",
     ],
@@ -143,6 +144,7 @@ window.LANGUAGES.cy = {
       "Agile a Scrum",
       "Datrys problemau",
       "Dogfennaeth ac ansawdd cod",
+      "Hygyrchedd (WCAG)",
       "Rheoli prosiectau ac amser",
       "Cydweithio a chyfathrebu",
       "Dysgu parhaus",
@@ -182,6 +184,12 @@ window.LANGUAGES.cy = {
     demo: "Demo byw",
     repo: "Cod ffynhonnell",
     writeup: "Erthygl",
+    origin: "Lle dechreuodd",
+
+    groupFeatured: "Dan sylw",
+    groupClient: "Gwefannau i gleientiaid",
+    groupGames: "Gemau",
+    groupTools: "Offer ac apiau",
 
     screenshotOf: "Sgrinlun o {name}",
     videoOf: "Fideo o {name}",
@@ -195,35 +203,36 @@ window.LANGUAGES.cy = {
       name: "Gwefan Coach Carys",
       type: "Gwefan",
       summary:
-        "Gwefan fodern i hyfforddwr personol, yn arddangos gwasanaethau a manylion cyswllt.",
+        "Gwefan un dudalen i hyfforddwr personol yng Nghaerffili, yn cyflwyno opsiynau hyfforddi, canlyniadau cleientiaid a sut i ddechrau.",
       description:
-        "Prosiect llawrydd i hyfforddwr personol mewn campfa leol. Mae gan y wefan ddyluniad glân a modern, llywio hawdd a chynllun ymatebol.",
+        "Prosiect llawrydd i Carys Watkins, hyfforddwr personol a chyd-berchennog PA Fitness yng Nghaerffili. Daw'r dyluniad du, gwyn a phinc llachar o gyfryngau cymdeithasol yr hyfforddwr a'r gampfa, ac mae'r dudalen yn arwain ymwelwyr o'r opsiynau hyfforddi a phedwar cam i ddechrau, drwy'r canlyniadau, y gampfa a'r cwestiynau cyffredin, at gysylltu.",
       highlights: [
-        "Dyluniad modern ac ymatebol",
-        "Llywio hawdd a rhyngwyneb hawdd ei ddefnyddio",
-        "Arddangos gwasanaethau a phrisiau",
+        "Golwg brand (du, gwyn a phinc llachar) yn seiliedig ar gyfryngau cymdeithasol y cleient",
+        "Opsiynau hyfforddi, \"sut mae'n gweithio\" mewn pedwar cam, a chwestiynau cyffredin",
+        "Oriel canlyniadau ac adran am gampfa PA Fitness",
+        "Cysylltu drwy WhatsApp, e-bost neu Instagram",
+        "Data strwythuredig fel bod peiriannau chwilio'n gallu dangos yr hyfforddwr a'r gampfa",
       ],
     },
     "Charity Website": {
       name: "Gwefan Elusen",
       type: "Gwefan",
       summary:
-        "Gwefan fodern i elusen leol, yn arddangos ei gwasanaethau a'i manylion cyswllt.",
+        "Gwefan i elusen leol, yn cyflwyno ei gwasanaethau a sut i gysylltu.",
       description:
-        "Prosiect llawrydd i elusen leol. Mae gan y wefan ddyluniad glân a modern, llywio hawdd a chynllun ymatebol.",
+        "Prosiect llawrydd i elusen leol, sydd ar y gweill ar hyn o bryd.",
       highlights: [
         "Dyluniad modern ac ymatebol",
-        "Llywio hawdd a rhyngwyneb hawdd ei ddefnyddio",
-        "Arddangos gwasanaethau a phrisiau",
+        "Cyflwyniad clir o wasanaethau'r elusen",
+        "Manylion cyswllt sy'n hawdd dod o hyd iddynt",
       ],
     },
     "Draig360": {
       type: "Ap Gwe",
       summary:
         "Cymhwysiad gwe pentwr llawn i gwmnïau adeiladu, ar gyfer rheoli swyddi, gweithwyr a deunyddiau.",
-      description: "Prosiect llawrydd sy'n seiliedig ar fy nhraethawd hir.",
+      description: "Prosiect llawrydd sy'n seiliedig ar fy nhraethawd hir, ac rwy'n parhau i'w ddatblygu.",
       highlights: [
-        "Datblygu'n parhau.",
         "Cymhwysiad byw gyda nifer o gwsmeriaid.",
         "Rheolaeth dros stoc a deunyddiau'r warws.",
         "Rheoli cylch bywyd swyddi ac ansawdd o'r dechrau i'r diwedd.",
@@ -250,26 +259,15 @@ window.LANGUAGES.cy = {
       name: "Gwefan Concrete Barbers",
       type: "Gwefan",
       summary:
-        "Gwefan fodern i siop barbwr leol, yn arddangos ei gwasanaethau a'i manylion cyswllt.",
+        "Gwefan un dudalen i siop barbwr yng Nghaerffili, gyda phrisiau pob barbwr, archebu drwy Booksy ac oriel o'u gwaith.",
       description:
-        "Prosiect llawrydd i siop barbwr leol. Mae gan y wefan ddyluniad glân a modern, gyda llywio hawdd a chynllun ymatebol.",
+        "Prosiect llawrydd i Concrete Barbers yng Nghaerffili. Gwefan un dudalen sy'n cyflwyno'r siop, prisiau pob barbwr, y tîm, oriel o'u gwaith, adolygiadau cwsmeriaid a sut i ddod o hyd iddyn nhw, gydag archebion yn mynd drwy dudalen Booksy bresennol y siop.",
       highlights: [
-        "Dyluniad modern ac ymatebol",
-        "Llywio hawdd a rhyngwyneb hawdd ei ddefnyddio",
-        "Arddangos gwasanaethau a phrisiau",
-      ],
-    },
-    "Detection Rule Generator": {
-      name: "Generadur Rheolau Canfod",
-      type: "Awtomeiddio",
-      summary:
-        "Offer Python sy'n troi data MITRE ATT&CK a SigmaHQ yn rheolau canfod Stroom ar gyfer Logiau Digwyddiadau Windows.",
-      description:
-        "Prosiect annibynnol yn Stroomworks. Mae'n cyfuno ac yn normaleiddio gwybodaeth am fygythiadau o MITRE ATT&CK a SigmaHQ, yna'n cynhyrchu rheolau dadansoddi y gall Stroom eu defnyddio, fel bod modd canfod ystod eang o weithgarwch maleisus mewn Logiau Digwyddiadau Windows.",
-      highlights: [
-        "Cyfuno a normaleiddio dwy ffynhonnell o wybodaeth am fygythiadau",
-        "Sgriptiau awtomeiddio sy'n cynhyrchu rheolau canfod y gellir eu defnyddio",
-        "Cyflwyno i'r cleient a gwella'r gwaith yn ôl eu hadborth",
+        "Prisiau ar gyfer pob barbwr, gyda thabiau i newid rhyngddynt",
+        "Dolenni archebu yn syth i dudalen Booksy y siop",
+        "Y tîm, oriel gyda blwch golau, ac adolygiadau cwsmeriaid",
+        "Map wedi'i fewnosod a data strwythuredig busnes lleol ar gyfer peiriannau chwilio",
+        "HTML, CSS a JavaScript plaen heb gam adeiladu",
       ],
     },
     "Game Compilation": {

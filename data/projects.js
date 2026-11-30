@@ -7,6 +7,17 @@
    ------
    name        Project title.
    type        Short label, e.g. "Web App", "Game", "Dissertation".
+   category    Which group the card appears in, in this order:
+                 featured  a large card at the top for your main work
+                 client    client websites
+                 games     video games
+                 tools     tools & apps (also used if left out)
+               Within a group, cards keep the order they have here.
+               Group headings are the group* labels in lang/*.js.
+   origin      Optional. The name of another project this one grew out
+               of, e.g. origin: "Site Management App". That project is
+               then shown as a "Where it started" link on this card
+               instead of as a card of its own.
    year        Year or any short label (e.g. "2024–25"), or null.
    accent      "orange" or "blue": the card's ink colour.
    image       Optional screenshot, e.g. "assets/projects/foo.png".
@@ -46,17 +57,20 @@ window.PROJECTS = [
   {
     name: "Coach Carys Website",
     type: "Website",
+    category: "client",
     year: 2026,
     company: "Freelance",
     accent: "orange",
     summary:
-      "A modern website for a personal trainer, showcasing services and contact information.",
+      "A one-page site for a personal trainer in Caerphilly, covering training options, client results and how to get started.",
     description:
-      "A freelance project for a personal trainer at a local gym. The website features a clean, modern design with easy navigation and responsive layout.",
+      "A freelance project for Carys Watkins, a personal trainer and co-owner of PA Fitness in Caerphilly. The bold black, white and pink design is taken from the trainer's and the gym's social media, and the page takes visitors from training options and four steps to get started, through results, the gym and FAQs, to getting in touch.",
     highlights: [
-      "Modern, responsive design",
-      "Easy navigation and user-friendly interface",
-      "Showcase of services and pricing",
+      "Brand look (black, white and hot pink) drawn from the client's socials",
+      "Training options, a four-step \"how it works\" and FAQs",
+      "Results gallery and a section on the PA Fitness gym",
+      "Contact by WhatsApp, email or Instagram",
+      "Structured data so search engines can show the trainer and gym",
     ],
     stack: ["HTML", "CSS", "JavaScript"],
     // links: {website:"https://coachcarys.co.uk/"},
@@ -64,19 +78,20 @@ window.PROJECTS = [
     status: "comingSoon",
   },
   {
-    name: "Charity Website",
+    name: "Caerphilly Community Gym Website",
     type: "Website",
+    category: "client",
     year: 2026,
     company: "Freelance",
-    accent: "blue",
+    accent: "orange",
     summary:
-      "A modern website for a local charity, showcasing services and contact information.",
+      "A website for Caerphilly Community Gym, presenting its services and how to get in touch.",
     description:
-      "A freelance project for a local charity. The website features a clean, modern design with easy navigation and responsive layout.",
+      "A freelance project for Caerphilly Community Gym, currently in progress.",
     highlights: [
       "Modern, responsive design",
-      "Easy navigation and user-friendly interface",
-      "Showcase of services and pricing",
+      "Clear presentation of the CIC's services",
+      "Easy-to-find contact details",
     ],
     stack: ["HTML", "CSS", "JavaScript"],
     // links: {website:"https://charity.co.uk/"},
@@ -86,17 +101,20 @@ window.PROJECTS = [
   {
     name: "Concrete Barbers Website",
     type: "Website",
+    category: "client",
     year: 2026,
     company: "Freelance",
     accent: "orange",
     summary:
-      "A modern website for a local barber shop, showcasing services and contact information.",
+      "A one-page site for a barber shop in Caerphilly, with prices for each barber, Booksy booking and a gallery of their work.",
     description:
-      "A freelance project for a local barber shop. The website features a clean, modern design with easy navigation and responsive layout.",
+      "A freelance project for Concrete Barbers in Caerphilly. A one-page site covering the shop, prices for each barber, the team, a gallery of their work, customer reviews and how to find them, with bookings going through the shop's existing Booksy page.",
     highlights: [
-      "Modern, responsive design",
-      "Easy navigation and user-friendly interface",
-      "Showcase of services and pricing",
+      "Prices for each barber, switchable with tabs",
+      "Booking links straight to the shop's Booksy page",
+      "Team, gallery with a lightbox, and customer reviews",
+      "Embedded map and local-business structured data for search",
+      "Plain HTML, CSS and JavaScript with no build step",
     ],
     stack: ["HTML", "CSS", "JavaScript"],
     links: {website:"https://euanw7.github.io/concrete-barbers-website/"},
@@ -105,6 +123,8 @@ window.PROJECTS = [
   {
     name: "Draig360",
     type: "Web App",
+    category: "featured",
+    origin: "Site Management App",
     year: 2026,
     company: "Freelance",
     accent: "blue",
@@ -112,9 +132,8 @@ window.PROJECTS = [
     summary:
       "A full-stack web application for construction companies, built to manage jobs, employees and materials.",
     description:
-      "A freelance project based on my dissertation. ",
+      "A freelance project based on my dissertation, which I continue to develop.",
     highlights: [
-      "Continued development.",
       "Live application with multiple customers.",
       "Control over warehouse stock and materials.",
       "End-to-end job lifecycle and quality management.",
@@ -131,9 +150,10 @@ window.PROJECTS = [
   {
     name: "Lunar Lander",
     type: "2D Game",
+    category: "games",
     year: 2026,
     company: "Personal",
-    accent: "orange",
+    accent: "blue",
     image: null,
     summary:
       "A 2D lunar lander game developed in Unity.",
@@ -148,27 +168,9 @@ window.PROJECTS = [
     video: "assets/projects/lunar-lander.mp4",
   },
   {
-    name: "Detection Rule Generator",
-    type: "Automation",
-    year: 2025,
-    company: "Stroomworks",
-    accent: "blue",
-    image: null,
-    summary:
-      "Python tooling that turns MITRE ATT&CK and SigmaHQ data into Stroom detection rules for Windows Event Logs.",
-    description:
-      "An independent project at Stroomworks. It combines and normalises threat intelligence from MITRE ATT&CK and SigmaHQ, then generates analytic rules that Stroom can deploy, so a broad range of malicious activity can be detected in Windows Event Logs.",
-    highlights: [
-      "Combines and normalises two threat-intelligence sources",
-      "Automation scripts produce deployable detection rules",
-      "Presented to the client and iterated on their feedback",
-    ],
-    stack: ["Python", "MITRE ATT&CK", "SigmaHQ", "Stroom"],
-    links: {},
-  },
-  {
     name: "Site Management App",
     type: "Dissertation",
+    category: "tools",
     year: 2025,
     accent: "orange",
     image: null,
@@ -189,6 +191,7 @@ window.PROJECTS = [
   {
     name: "Game Compilation",
     type: "2D Games",
+    category: "games",
     year: 2025,
     company: "Personal",
     accent: "blue",
@@ -210,6 +213,7 @@ window.PROJECTS = [
   {
     name: "Language Learning App",
     type: "Desktop App",
+    category: "tools",
     year: 2025,
     company: "University",
     accent: "orange",
@@ -232,6 +236,7 @@ window.PROJECTS = [
   {
     name: "Stealth Side-Scroller",
     type: "2D Game",
+    category: "games",
     year: 2025,
     company: "University",
     accent: "blue",
@@ -252,6 +257,7 @@ window.PROJECTS = [
   {
     name: "Web Chat App",
     type: "Web App",
+    category: "tools",
     year: 2024,
     accent: "orange",
     image: null,

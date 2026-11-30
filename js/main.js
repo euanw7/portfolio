@@ -192,33 +192,67 @@
   /* ---------------------------------------------------------------
      Project cards
      --------------------------------------------------------------- */
-  const grid = document.getElementById("project-grid");
+  const grid = document.getElementById("project-groups");
   let projects = [];
   let cardsShown = false;
 
+  // Groups in the order they appear; anything without a known category
+  // goes in the last one. Headings come from the group* labels in lang/*.js
+  // (groupFeatured, groupClient, ...).
+  const GROUPS = ["featured", "client", "games", "tools"];
+  const groupOf = (p) => (GROUPS.includes(p.category) ? p.category : GROUPS[GROUPS.length - 1]);
+  // How many highlights a featured card shows (the rest are in the details)
+  const FEATURED_HIGHLIGHTS = 4;
+
+  function card(p, i, delay) {
+    const featured = groupOf(p) === "featured";
+    const [linkKey, linkUrl] = sortedLinks(p.links).find(([k]) => CARD_LINKS.includes(k)) || [];
+    const originIndex = p.origin ? projects.findIndex((o) => o.key === p.origin) : -1;
+    const origin = projects[originIndex];
+    return `
+      <article class="project${featured ? " project-featured" : ""} reveal" data-accent="${p.accent}" style="--delay:${delay}ms">
+        ${media(p, "project-img")}
+        <div class="project-body">
+          <p class="project-meta">${meta(p)}</p>
+          <h4 class="project-title">${esc(p.name)}</h4>
+          <p class="project-summary">${esc(p.summary)}</p>
+          ${featured && p.highlights.length ? `<ul class="entry-points project-highlights">${p.highlights.slice(0, FEATURED_HIGHLIGHTS).map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
+          ${stackList(p.stack)}
+          ${origin ? `
+          <p class="project-origin">
+            <span class="project-origin-label">${esc(t("origin"))}</span>
+            <button class="project-origin-open" type="button" aria-haspopup="dialog" data-index="${originIndex}">${esc(origin.name)}<span class="project-origin-meta">${meta(origin)}</span> <span aria-hidden="true">&rarr;</span></button>
+          </p>` : ""}
+          <div class="project-foot">
+            <button class="project-open" type="button" aria-haspopup="dialog" data-index="${i}">
+              ${esc(t("readMore"))}<span class="visually-hidden"> ${esc(t("readMoreAbout", { name: p.name }))}</span> <span aria-hidden="true">&rarr;</span>
+            </button>
+            ${linkUrl ? `<a class="project-link" href="${esc(linkUrl)}" target="_blank" rel="noopener">${esc(t(linkKey))}<span class="visually-hidden">: ${esc(p.name)} (${esc(t("newTab"))})</span> <span aria-hidden="true">&nearr;</span></a>` : ""}
+          </div>
+        </div>
+      </article>`;
+  }
+
   function renderProjects() {
     if (!grid) return;
-    projects = (window.PROJECTS || []).map(localise);
+    // key: the English name, which origin refers to (name may be translated)
+    projects = (window.PROJECTS || []).map((p) => ({ ...localise(p), key: p.name }));
+    // A project that another one grew out of is shown on that card instead
+    const origins = new Set(projects.map((p) => p.origin).filter(Boolean));
+    const shown = projects.map((p, i) => ({ p, i })).filter(({ p }) => !origins.has(p.key));
+
     grid.querySelectorAll("video").forEach((v) => videoObserver.unobserve(v));
-    grid.innerHTML = projects
-      .map((p, i) => {
-        const [linkKey, linkUrl] = sortedLinks(p.links).find(([k]) => CARD_LINKS.includes(k)) || [];
+    grid.innerHTML = GROUPS
+      .map((g) => {
+        const items = shown.filter(({ p }) => groupOf(p) === g);
+        if (!items.length) return "";
         return `
-        <article class="project reveal" data-accent="${p.accent}" style="--delay:${Math.min(i, 8) * 70}ms">
-          ${media(p, "project-img")}
-          <div class="project-body">
-            <p class="project-meta">${meta(p)}</p>
-            <h3 class="project-title">${esc(p.name)}</h3>
-            <p class="project-summary">${esc(p.summary)}</p>
-            ${stackList(p.stack)}
-            <div class="project-foot">
-              <button class="project-open" type="button" aria-haspopup="dialog">
-                ${esc(t("readMore"))}<span class="visually-hidden"> ${esc(t("readMoreAbout", { name: p.name }))}</span> <span aria-hidden="true">&rarr;</span>
-              </button>
-              ${linkUrl ? `<a class="project-link" href="${esc(linkUrl)}" target="_blank" rel="noopener">${esc(t(linkKey))}<span class="visually-hidden">: ${esc(p.name)} (${esc(t("newTab"))})</span> <span aria-hidden="true">&nearr;</span></a>` : ""}
-            </div>
+        <section class="project-group project-group-${g}" aria-labelledby="project-group-${g}">
+          <h3 class="project-group-title reveal" id="project-group-${g}">${esc(t(`group${g[0].toUpperCase()}${g.slice(1)}`))}</h3>
+          <div class="project-grid">
+            ${items.map(({ p, i }, n) => card(p, i, Math.min(n, 6) * 70)).join("")}
           </div>
-        </article>`;
+        </section>`;
       })
       .join("");
 
@@ -227,8 +261,8 @@
     cardsShown = true;
 
     setupMedia(grid);
-    grid.querySelectorAll(".project-open").forEach((btn, i) =>
-      btn.addEventListener("click", () => openProject(projects[i], btn)));
+    grid.querySelectorAll("[data-index]").forEach((btn) =>
+      btn.addEventListener("click", () => openProject(projects[Number(btn.dataset.index)], btn)));
   }
 
   /* ---------------------------------------------------------------

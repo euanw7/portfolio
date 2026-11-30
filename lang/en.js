@@ -29,6 +29,13 @@ window.LANGUAGES.en = {
     demo: "Live demo",
     repo: "Source code",
     writeup: "Write-up",
+    origin: "Where it started",
+
+    // Project group headings (see category in data/projects.js)
+    groupFeatured: "Featured",
+    groupClient: "Client websites",
+    groupGames: "Games",
+    groupTools: "Tools & apps",
 
     // Images and videos
     screenshotOf: "Screenshot of {name}",

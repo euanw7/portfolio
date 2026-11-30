@@ -199,11 +199,10 @@
       <div class="container section-grid">
         <header class="section-head reveal">
           <h2><span class="mark mark-blue" data-i18n="projects.title">Projects</span></h2>
-          <p class="section-note" data-i18n="projects.note">Open a project for the details.</p>
         </header>
         <div class="section-body">
           <!-- Cards are generated from PROJECTS in data/projects.js -->
-          <div class="project-grid" id="project-grid"></div>
+          <div class="project-groups" id="project-groups"></div>
           <noscript><p>Enable JavaScript to see the project cards.</p></noscript>
         </div>
       </div>
@@ -224,14 +223,15 @@
                 <h3><span data-i18n="exp.stroomworks.role">Junior Software Developer</span> <span class="entry-org" data-i18n="exp.stroomworks.org">Stroomworks Ltd, Bristol</span></h3>
                 <p data-i18n="exp.stroomworks.intro">Working on Stroom, a large-scale data analytics platform originally developed by GCHQ.</p>
                 <ul class="entry-points" data-i18n="exp.stroomworks.points">
-                  <li>Maintain and extend Stroom using Java and the GWT web framework.</li>
-                  <li>Delivered an independent Python project that generates Stroom analytic rules by combining and normalising data from MITRE ATT&amp;CK and SigmaHQ, enabling detection of a broad range of malicious activity in Windows Event Logs.</li>
-                  <li>Designed and built automation scripts that turn threat-intelligence datasets into deployable detection rules.</li>
+                  <li>Maintain and extend Stroom using Java and the GWT web framework, contributing features and fixes to the public open-source project, such as a new document type with scheduled execution, a Shannon entropy function and zip uploads from the UI.</li>
+                  <li>Co-developed the new interactive floor-map feature that plots entities on building plans and replays activity over time. Built the map canvas with zoom and pan, the timeline with a histogram and playback controls, animated movement trails, area tracking and entity clustering, after first prototyping the idea as a JavaFX desktop app.</li>
+                  <li>Delivered an independent Python project that generates Stroom analytic rules by combining and normalising data from MITRE ATT&amp;CK and SigmaHQ, with automation scripts that turn the threat-intelligence data into deployable detection rules for Windows Event Logs.</li>
+                  <li>Co-developed the new company website in Next.js, React, TypeScript and Tailwind CSS, replacing a Wix site: a static build with automated deployment, WCAG accessibility fixes, consent-based analytics and the product documentation built in.</li>
                   <li>Present technical work directly to the client, gathering feedback and iterating to meet operational requirements.</li>
                   <li>Work in an Agile team with daily stand-ups and weekly reviews, delivering to tight deadlines while keeping code quality and documentation clear.</li>
                 </ul>
                 <ul class="inline-list" aria-label="Technologies" data-i18n-attr="aria-label:experience.technologies">
-                  <li>Java</li><li>GWT</li><li>Python</li><li>MITRE ATT&amp;CK</li><li>Sigma</li>
+                  <li>Java</li><li>GWT</li><li>JavaFX</li><li>Python</li><li>TypeScript</li><li>Next.js</li><li>Tailwind CSS</li><li>MITRE ATT&amp;CK</li><li>Sigma</li>
                 </ul>
               </div>
             </li>
@@ -311,19 +311,19 @@
           <!-- data-accent="solar" (orange) or "volt" (blue) colours a group -->
           <div class="skill-group reveal" data-accent="solar">
             <h3 data-i18n="skills.languages">Languages</h3>
-            <ul><li>C#</li><li>Java</li><li>Python</li><li>PHP</li><li>TypeScript</li><li>JavaScript</li></ul>
+            <ul><li>C#</li><li>Java</li><li>Python</li><li>PHP</li><li>TypeScript</li><li>JavaScript</li><li>HTML &amp; CSS</li></ul>
           </div>
           <div class="skill-group reveal" data-accent="volt">
             <h3 data-i18n="skills.frameworks">Frameworks</h3>
-            <ul><li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>Laravel</li><li>Blazor</li><li>WPF</li><li>GWT</li></ul>
+            <ul><li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>Laravel</li><li>Next.js</li><li>Tailwind CSS</li><li>Blazor</li><li>WPF</li><li>JavaFX</li><li>GWT</li></ul>
           </div>
           <div class="skill-group reveal" data-accent="solar">
             <h3 data-i18n="skills.tools">Data &amp; tools</h3>
-            <ul><li>SQL (MySQL, PostgreSQL)</li><li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Jira</li></ul>
+            <ul><li>SQL (MySQL, PostgreSQL)</li><li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>Bitbucket</li><li>Jira</li><li>Unity</li></ul>
           </div>
           <div class="skill-group reveal" data-accent="volt">
             <h3 data-i18n="skills.ways">Ways of working</h3>
-            <ul data-i18n="skills.waysList"><li>Agile &amp; Scrum</li><li>Problem solving</li><li>Documentation &amp; code quality</li><li>Project &amp; time management</li><li>Collaboration &amp; communication</li><li>Continuous learning</li></ul>
+            <ul data-i18n="skills.waysList"><li>Agile &amp; Scrum</li><li>Problem solving</li><li>Documentation &amp; code quality</li><li>Accessibility (WCAG)</li><li>Project &amp; time management</li><li>Collaboration &amp; communication</li><li>Continuous learning</li></ul>
           </div>
         </div>
       </div>
