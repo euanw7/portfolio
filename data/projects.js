@@ -168,6 +168,28 @@ window.PROJECTS = [
     video: "assets/projects/lunar-lander.mp4",
   },
   {
+    name: "NFC Portal Reader",
+    type: "Desktop App",
+    category: "tools",
+    year: 2026,
+    company: "Personal",
+    accent: "orange",
+    image: null,
+    summary:
+      "A Python app that reads NFC Skylanders figures from a USB Portal of Power, keeps a collection of them, and summons each one as a desktop companion.",
+    description:
+      "A personal project that talks to the Skylanders Portal of Power directly over USB HID. Place an NFC figure on the portal and the app identifies it, adds it to your collection and dumps its data. A small animated version of the character then climbs out of a portal on your desktop, wanders around and stands on top of your open windows.",
+    highlights: [
+      "Speaks to the portal's USB protocol directly, on Windows, Linux and WSL",
+      "Identifies figures and keeps a collection of every one scanned",
+      "Full figure dumps saved as raw binaries and annotated hex, read-only",
+      "Animated desktop companions that walk along, ride and fall off open windows",
+      "Reconnects automatically if the portal is unplugged"
+    ],
+    stack: ["Python", "Tkinter", "hidapi"],
+    video: "assets/projects/sky_portal.mp4",
+  },
+  {
     name: "Site Management App",
     type: "Dissertation",
     category: "tools",

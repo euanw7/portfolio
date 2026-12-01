@@ -214,16 +214,16 @@ window.LANGUAGES.cy = {
         "Data strwythuredig fel bod peiriannau chwilio'n gallu dangos yr hyfforddwr a'r gampfa",
       ],
     },
-    "Charity Website": {
-      name: "Gwefan Elusen",
+    "Caerphilly Community Gym Website": {
+      name: "Gwefan Caerphilly Community Gym",
       type: "Gwefan",
       summary:
-        "Gwefan i elusen leol, yn cyflwyno ei gwasanaethau a sut i gysylltu.",
+        "Gwefan i Caerphilly Community Gym, yn cyflwyno ei gwasanaethau a sut i gysylltu.",
       description:
-        "Prosiect llawrydd i elusen leol, sydd ar y gweill ar hyn o bryd.",
+        "Prosiect llawrydd i Caerphilly Community Gym, sydd ar y gweill ar hyn o bryd.",
       highlights: [
         "Dyluniad modern ac ymatebol",
-        "Cyflwyniad clir o wasanaethau'r elusen",
+        "Cyflwyniad clir o wasanaethau'r Cwmni Buddiant Cymunedol",
         "Manylion cyswllt sy'n hawdd dod o hyd iddynt",
       ],
     },
@@ -253,6 +253,21 @@ window.LANGUAGES.cy = {
         "Mecaneg hedfan ffisegol a disgyrchiant wedi'u hadeiladu'n bwrpasol",
         "Rheoli tanwydd a bonysau hwb",
         "Planedau, lleuadau ac asteroidau lluosog sy'n cylchdroi o amgylch ei gilydd",
+      ],
+    },
+    "NFC Portal Reader": {
+      name: "Darllenydd Porth NFC",
+      type: "Ap Penbwrdd",
+      summary:
+        "Ap Python sy'n darllen ffigurau NFC Skylanders o Borth Pŵer USB, yn cadw casgliad ohonyn nhw, ac yn galw pob un i'r bwrdd gwaith fel cydymaith.",
+      description:
+        "Prosiect personol sy'n cyfathrebu'n uniongyrchol â Phorth Pŵer Skylanders dros USB HID. Rhowch ffigur ar y porth ac mae'r ap yn ei adnabod, yn ei ychwanegu at eich casgliad ac yn cadw copi o'i ddata. Yna mae fersiwn bach animeiddiedig o'r cymeriad yn dringo allan o borth ar eich bwrdd gwaith, yn crwydro o gwmpas ac yn sefyll ar ben eich ffenestri agored.",
+      highlights: [
+        "Yn defnyddio protocol USB y porth yn uniongyrchol, ar Windows, Linux a WSL",
+        "Yn adnabod ffigurau ac yn cadw casgliad o bob un a sganiwyd",
+        "Yn cadw data llawn pob ffigur fel ffeiliau deuaidd a hecs anodedig, heb ysgrifennu dim i'r ffigur",
+        "Cymdeithion animeiddiedig ar y bwrdd gwaith sy'n cerdded ar hyd ffenestri agored, yn symud gyda nhw ac yn cwympo oddi arnyn nhw",
+        "Yn ailgysylltu'n awtomatig os caiff y porth ei ddatgysylltu",
       ],
     },
     "Concrete Barbers Website": {
