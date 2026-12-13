@@ -98,28 +98,28 @@ window.PROJECTS = [
     image: "assets/projects/charity-website.png",
     status: "comingSoon",
   },
-  {
-    name: "Concrete Barbers Website",
-    type: "Website",
-    category: "client",
-    year: 2026,
-    company: "Freelance",
-    accent: "orange",
-    summary:
-      "A one-page site for a barber shop in Caerphilly, with prices for each barber, Booksy booking and a gallery of their work.",
-    description:
-      "A freelance project for Concrete Barbers in Caerphilly. A one-page site covering the shop, prices for each barber, the team, a gallery of their work, customer reviews and how to find them, with bookings going through the shop's existing Booksy page.",
-    highlights: [
-      "Prices for each barber, switchable with tabs",
-      "Booking links straight to the shop's Booksy page",
-      "Team, gallery with a lightbox, and customer reviews",
-      "Embedded map and local-business structured data for search",
-      "Plain HTML, CSS and JavaScript with no build step",
-    ],
-    stack: ["HTML", "CSS", "JavaScript"],
-    links: {website:"https://euanw7.github.io/concrete-barbers-website/"},
-    image: "assets/projects/concrete-barbers-website.png",
-  },
+  // {
+  //   name: "Concrete Barbers Website",
+  //   type: "Website",
+  //   category: "client",
+  //   year: 2026,
+  //   company: "Freelance",
+  //   accent: "orange",
+  //   summary:
+  //     "A one-page site for a barber shop in Caerphilly, with prices for each barber, Booksy booking and a gallery of their work.",
+  //   description:
+  //     "A freelance project for Concrete Barbers in Caerphilly. A one-page site covering the shop, prices for each barber, the team, a gallery of their work, customer reviews and how to find them, with bookings going through the shop's existing Booksy page.",
+  //   highlights: [
+  //     "Prices for each barber, switchable with tabs",
+  //     "Booking links straight to the shop's Booksy page",
+  //     "Team, gallery with a lightbox, and customer reviews",
+  //     "Embedded map and local-business structured data for search",
+  //     "Plain HTML, CSS and JavaScript with no build step",
+  //   ],
+  //   stack: ["HTML", "CSS", "JavaScript"],
+  //   links: {website:"https://euanw7.github.io/concrete-barbers-website/"},
+  //   image: "assets/projects/concrete-barbers-website.png",
+  // },
   {
     name: "Draig360",
     type: "Web App",
